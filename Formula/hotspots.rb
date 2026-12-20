@@ -1,18 +1,18 @@
 class Hotspots < Formula
   desc "Static analysis CLI for TypeScript that computes Local Risk Score (LRS)"
   homepage "https://hotspots.dev"
-  version "5.4.0"
+  version "6.0.0"
   license "MIT"
 
   on_macos do
-    url "https://github.com/Stephen-Collins-tech/hotspots/releases/download/v5.4.0/hotspots-darwin-aarch64.tar.gz"
-    sha256 "cacbb852413d26a61f287669d89693970fbe79ea5962d8dd0974f89663cd3cf9"
+    url "https://github.com/Stephen-Collins-tech/hotspots/releases/download/v6.0.0/hotspots-darwin-aarch64.tar.gz"
+    sha256 "4f18a8e6ef1ea2888c72fe7d8b3e147fd2c516f497c999d8a106070bedfb1f74"
   end
 
   on_linux do
     on_amd64 do
-      url "https://github.com/Stephen-Collins-tech/hotspots/releases/download/v5.4.0/hotspots-linux-x86_64.tar.gz"
-      sha256 "ec31ddd966feb6ea70a3a615fece41911fc75a74780f1f76d63b38b164d824dd"
+      url "https://github.com/Stephen-Collins-tech/hotspots/releases/download/v6.0.0/hotspots-linux-x86_64.tar.gz"
+      sha256 "113ad5cd22c8c22c62d941e40e0ba35ee1d6f57bdf7cbcaf22e921ec3038d2ad"
     end
   end
 
